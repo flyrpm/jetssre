@@ -1,0 +1,56 @@
+Feb 19 08:00:01 web01 systemd[1]: Started Session 41 of user deploy.
+Feb 19 08:00:05 web01 kernel: [1234567.890] EXT4-fs (sda1): re-mounted. Opts: errors=remount-ro
+Feb 19 08:00:30 web01 sshd[2201]: Accepted publickey for deploy from 10.0.1.5 port 52341 ssh2
+Feb 19 08:01:00 web01 CRON[2250]: (root) CMD (/usr/local/bin/check-disk.sh)
+Feb 19 08:01:12 web01 kernel: [1234629.112] Out of memory: Kill process 3141 (java) score 892 or sacrifice child
+Feb 19 08:01:12 web01 kernel: [1234629.113] Killed process 3141 (java) total-vm:4194304kB, anon-rss:3981234kB, file-rss:0kB, shmem-rss:0kB
+Feb 19 08:01:12 web01 kernel: [1234629.114] oom_reaper: reaped process 3141 (java), now anon-rss:0kB, file-rss:0kB, shmem-rss:0kB
+Feb 19 08:01:13 web01 systemd[1]: order-service.service: Main process exited, code=killed, status=9/KILL
+Feb 19 08:01:13 web01 systemd[1]: order-service.service: Failed with result 'oom-kill'.
+Feb 19 08:01:13 web01 systemd[1]: Failed to start Order Processing Service.
+Feb 19 08:01:14 web01 systemd[1]: order-service.service: Scheduled restart job, restart counter is at 1.
+Feb 19 08:01:15 web01 systemd[1]: Started Order Processing Service.
+Feb 19 08:01:16 web01 kernel: [1234633.220] Out of memory: Kill process 3198 (java) score 891 or sacrifice child
+Feb 19 08:01:16 web01 kernel: [1234633.221] Killed process 3198 (java) total-vm:4194304kB, anon-rss:3979100kB, file-rss:0kB, shmem-rss:0kB
+Feb 19 08:01:17 web01 systemd[1]: order-service.service: Main process exited, code=killed, status=9/KILL
+Feb 19 08:01:17 web01 systemd[1]: order-service.service: Failed with result 'oom-kill'.
+Feb 19 08:01:17 web01 systemd[1]: order-service.service: Scheduled restart job, restart counter is at 2.
+Feb 19 08:01:18 web01 systemd[1]: Started Order Processing Service.
+Feb 19 08:01:20 web01 kernel: [1234637.445] Out of memory: Kill process 3255 (java) score 890 or sacrifice child
+Feb 19 08:01:20 web01 kernel: [1234637.446] Killed process 3255 (java) total-vm:4194304kB, anon-rss:3977050kB, file-rss:0kB, shmem-rss:0kB
+Feb 19 08:01:21 web01 systemd[1]: order-service.service: Main process exited, code=killed, status=9/KILL
+Feb 19 08:01:21 web01 systemd[1]: order-service.service: Failed with result 'oom-kill'.
+Feb 19 08:01:21 web01 systemd[1]: order-service.service: Start request repeated too quickly.
+Feb 19 08:01:21 web01 systemd[1]: order-service.service: Failed with result 'start-limit-hit'.
+Feb 19 08:01:21 web01 systemd[1]: Failed to start Order Processing Service.
+Feb 19 08:02:00 web01 CRON[2301]: (root) CMD (/usr/local/bin/check-disk.sh)
+Feb 19 08:02:01 web01 check-disk.sh[2302]: WARNING: /var/log is at 89% capacity
+Feb 19 08:02:01 web01 check-disk.sh[2302]: WARNING: /data is at 95% capacity
+Feb 19 08:02:33 web01 kernel: [1234810.770] XFS (sdb1): filesystem is write-protected, mounting read-only
+Feb 19 08:02:33 web01 kernel: [1234810.772] XFS (sdb1): Mounting V5 Filesystem
+Feb 19 08:02:45 web01 postfix/smtp[2350]: connect to mail.example.com[93.184.216.34]:25: Connection timed out
+Feb 19 08:02:45 web01 postfix/smtp[2350]: warning: mail.example.com: No MX or A for mail.example.com
+Feb 19 08:03:00 web01 kernel: [1234877.001] EXT4-fs error (device sda1): ext4_find_entry:1455: inode #2: comm nginx: reading directory lblock 0
+Feb 19 08:03:01 web01 kernel: [1234877.005] EXT4-fs error (device sda1): ext4_find_entry:1455: inode #2: comm nginx: reading directory lblock 0
+Feb 19 08:03:30 web01 sshd[2410]: Invalid user admin from 203.0.113.50 port 44322
+Feb 19 08:03:31 web01 sshd[2411]: Invalid user root from 203.0.113.50 port 44323
+Feb 19 08:03:32 web01 sshd[2412]: Invalid user ubuntu from 203.0.113.50 port 44324
+Feb 19 08:03:33 web01 sshd[2413]: Invalid user pi from 203.0.113.50 port 44325
+Feb 19 08:03:34 web01 sshd[2414]: Invalid user test from 203.0.113.50 port 44326
+Feb 19 08:03:35 web01 sshd[2415]: message repeated 5 times: [ Failed password for invalid user test from 203.0.113.50 port 44326 ssh2]
+Feb 19 08:03:35 web01 sshd[2415]: error: maximum authentication attempts exceeded for invalid user test from 203.0.113.50 port 44326 ssh2 [preauth]
+Feb 19 08:03:35 web01 sshd[2415]: Disconnecting invalid user test 203.0.113.50 port 44326: Too many authentication failures [preauth]
+Feb 19 08:03:35 web01 kernel: [1234912.001] nf_conntrack: table full, dropping packet
+Feb 19 08:03:36 web01 kernel: [1234912.002] nf_conntrack: table full, dropping packet
+Feb 19 08:03:37 web01 kernel: [1234912.003] nf_conntrack: table full, dropping packet
+Feb 19 08:04:00 web01 CRON[2450]: (root) CMD (/usr/local/bin/backup.sh)
+Feb 19 08:04:01 web01 backup.sh[2451]: ERROR: cannot write to /backup - no space left on device
+Feb 19 08:04:01 web01 backup.sh[2451]: FATAL: backup failed, exiting
+Feb 19 08:05:00 web01 ntpd[812]: time reset -2.143201 s
+Feb 19 08:05:01 web01 ntpd[812]: synchronized to 10.0.0.1, stratum 2
+Feb 19 08:06:00 web01 systemd[1]: Reloading nginx.
+Feb 19 08:06:01 web01 systemd[1]: Reloaded nginx.
+Feb 19 08:06:30 web01 sshd[2550]: Accepted publickey for ops from 10.0.1.8 port 61002 ssh2
+Feb 19 08:06:31 web01 sudo[2555]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/bin/systemctl restart order-service
+Feb 19 08:06:32 web01 systemd[1]: Starting Order Processing Service...
+Feb 19 08:06:35 web01 systemd[1]: Started Order Processing Service.

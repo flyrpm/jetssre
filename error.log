@@ -1,0 +1,20 @@
+2026/02/19 08:01:38 [error] 1234#1234: *42 connect() failed (111: Connection refused) while connecting to upstream, client: 192.168.1.10, server: api.internal, request: "PUT /api/orders/7 HTTP/1.1", upstream: "http://10.0.0.20:8080/api/orders/7", host: "api.internal"
+2026/02/19 08:01:38 [warn] 1234#1234: *42 upstream server temporarily disabled while connecting to upstream, client: 192.168.1.10, server: api.internal, request: "PUT /api/orders/7 HTTP/1.1", upstream: "http://10.0.0.20:8080/api/orders/7", host: "api.internal"
+2026/02/19 08:01:38 [error] 1234#1234: *42 no live upstreams while connecting to upstream, client: 192.168.1.10, server: api.internal, request: "PUT /api/orders/7 HTTP/1.1", upstream: "http://10.0.0.20:8080", host: "api.internal"
+2026/02/19 08:02:05 [error] 1234#1234: *57 connect() failed (111: Connection refused) while connecting to upstream, client: 192.168.1.10, server: api.internal, request: "GET /api/orders HTTP/1.1", upstream: "http://10.0.0.20:8080/api/orders", host: "api.internal"
+2026/02/19 08:02:05 [error] 1234#1234: *57 no live upstreams while connecting to upstream, client: 192.168.1.10, server: api.internal, request: "GET /api/orders HTTP/1.1", upstream: "http://10.0.0.20:8080", host: "api.internal"
+2026/02/19 08:02:25 [error] 1234#1234: *71 connect() failed (111: Connection refused) while connecting to upstream, client: 192.168.1.44, server: api.internal, request: "PUT /api/users/3 HTTP/1.1", upstream: "http://10.0.0.20:8080/api/users/3", host: "api.internal"
+2026/02/19 08:02:25 [error] 1234#1234: *71 no live upstreams while connecting to upstream, client: 192.168.1.44, server: api.internal, request: "PUT /api/users/3 HTTP/1.1", upstream: "http://10.0.0.20:8080", host: "api.internal"
+2026/02/19 08:03:10 [error] 1234#1234: *88 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 192.168.1.55, server: api.internal, request: "GET /api/reports HTTP/1.1", upstream: "http://10.0.0.21:8080/api/reports", host: "api.internal"
+2026/02/19 08:03:15 [error] 1234#1234: *89 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 192.168.1.10, server: api.internal, request: "GET /api/reports HTTP/1.1", upstream: "http://10.0.0.21:8080/api/reports", host: "api.internal"
+2026/02/19 08:03:22 [error] 1234#1234: *93 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 192.168.1.22, server: api.internal, request: "GET /api/reports HTTP/1.1", upstream: "http://10.0.0.21:8080/api/reports", host: "api.internal"
+2026/02/19 08:04:01 [warn] 1234#1234: *110 client exceeded rate limit: 192.168.1.99, server: api.internal
+2026/02/19 08:04:02 [warn] 1234#1234: *111 client exceeded rate limit: 192.168.1.99, server: api.internal
+2026/02/19 08:04:03 [warn] 1234#1234: *112 client exceeded rate limit: 192.168.1.99, server: api.internal
+2026/02/19 08:04:04 [warn] 1234#1234: *113 client exceeded rate limit: 192.168.1.99, server: api.internal
+2026/02/19 08:04:05 [warn] 1234#1234: *114 client exceeded rate limit: 192.168.1.99, server: api.internal
+2026/02/19 08:04:06 [crit] 1234#1234: *115 SSL_do_handshake() failed (SSL: error:14094410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure) while SSL handshaking, client: 203.0.113.77, server: 0.0.0.0:443
+2026/02/19 08:05:00 [error] 1234#1234: *140 open() "/var/www/html/favicon.ico" failed (2: No such file or directory), client: 192.168.1.10, server: api.internal, request: "GET /favicon.ico HTTP/1.1", host: "api.internal"
+2026/02/19 08:05:30 [error] 1234#1234: *145 recv() failed (104: Connection reset by peer) while reading response header from upstream, client: 192.168.1.33, server: api.internal, request: "POST /api/bulk-import HTTP/1.1", upstream: "http://10.0.0.21:8080/api/bulk-import", host: "api.internal"
+2026/02/19 08:06:00 [alert] 1234#1234: worker process 1235 exited on signal 11
+2026/02/19 08:06:00 [notice] 1234#1234: start worker process 1242

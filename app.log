@@ -1,0 +1,27 @@
+{"timestamp":"2026-02-19T08:01:00.012Z","level":"INFO","service":"order-service","msg":"Service started","version":"2.4.1","pid":3141}
+{"timestamp":"2026-02-19T08:01:01.105Z","level":"INFO","service":"order-service","msg":"Connected to database","host":"db01.internal","port":5432,"db":"orders"}
+{"timestamp":"2026-02-19T08:01:01.210Z","level":"INFO","service":"order-service","msg":"Connected to cache","host":"redis01.internal","port":6379}
+{"timestamp":"2026-02-19T08:01:05.300Z","level":"INFO","service":"order-service","msg":"HTTP server listening","port":8080}
+{"timestamp":"2026-02-19T08:01:18.442Z","level":"INFO","service":"order-service","msg":"Request received","method":"GET","path":"/api/orders","user":"alice","request_id":"req-001","latency_ms":44}
+{"timestamp":"2026-02-19T08:01:30.100Z","level":"INFO","service":"order-service","msg":"Request received","method":"GET","path":"/api/orders","user":"carol","request_id":"req-002","latency_ms":41}
+{"timestamp":"2026-02-19T08:01:35.500Z","level":"WARN","service":"order-service","msg":"Slow query detected","query":"SELECT * FROM orders WHERE user_id=7 ORDER BY created_at DESC","duration_ms":980,"threshold_ms":500}
+{"timestamp":"2026-02-19T08:01:35.510Z","level":"ERROR","service":"order-service","msg":"Request failed","method":"PUT","path":"/api/orders/7","user":"alice","request_id":"req-003","error":"pq: deadlock detected","latency_ms":1203}
+{"timestamp":"2026-02-19T08:01:35.515Z","level":"ERROR","service":"order-service","msg":"Database transaction rolled back","request_id":"req-003","reason":"deadlock"}
+{"timestamp":"2026-02-19T08:01:50.200Z","level":"INFO","service":"order-service","msg":"Request received","method":"GET","path":"/api/orders","user":"dave","request_id":"req-004","latency_ms":39}
+{"timestamp":"2026-02-19T08:02:00.000Z","level":"WARN","service":"order-service","msg":"Memory usage high","heap_used_mb":3812,"heap_total_mb":4096,"threshold_mb":3500}
+{"timestamp":"2026-02-19T08:02:05.100Z","level":"WARN","service":"order-service","msg":"Slow query detected","query":"SELECT * FROM orders JOIN line_items ON orders.id = line_items.order_id WHERE status='pending'","duration_ms":1950,"threshold_ms":500}
+{"timestamp":"2026-02-19T08:02:05.110Z","level":"ERROR","service":"order-service","msg":"Request failed","method":"GET","path":"/api/orders","user":"alice","request_id":"req-005","error":"context deadline exceeded","latency_ms":2101}
+{"timestamp":"2026-02-19T08:02:10.300Z","level":"WARN","service":"order-service","msg":"Memory usage high","heap_used_mb":3955,"heap_total_mb":4096,"threshold_mb":3500}
+{"timestamp":"2026-02-19T08:02:15.000Z","level":"ERROR","service":"order-service","msg":"Failed to connect to cache","host":"redis01.internal","port":6379,"error":"dial tcp 10.0.0.30:6379: connect: connection refused","attempt":1}
+{"timestamp":"2026-02-19T08:02:15.500Z","level":"ERROR","service":"order-service","msg":"Failed to connect to cache","host":"redis01.internal","port":6379,"error":"dial tcp 10.0.0.30:6379: connect: connection refused","attempt":2}
+{"timestamp":"2026-02-19T08:02:16.000Z","level":"ERROR","service":"order-service","msg":"Failed to connect to cache","host":"redis01.internal","port":6379,"error":"dial tcp 10.0.0.30:6379: connect: connection refused","attempt":3}
+{"timestamp":"2026-02-19T08:02:16.001Z","level":"WARN","service":"order-service","msg":"Cache unavailable, falling back to database","impact":"increased latency expected"}
+{"timestamp":"2026-02-19T08:02:20.000Z","level":"WARN","service":"order-service","msg":"Memory usage high","heap_used_mb":4050,"heap_total_mb":4096,"threshold_mb":3500}
+{"timestamp":"2026-02-19T08:02:25.100Z","level":"ERROR","service":"order-service","msg":"Request failed","method":"PUT","path":"/api/users/3","user":"dave","request_id":"req-006","error":"pq: out of shared memory","latency_ms":1887}
+{"timestamp":"2026-02-19T08:02:28.000Z","level":"FATAL","service":"order-service","msg":"Out of memory, process terminating","heap_used_mb":4090,"heap_total_mb":4096}
+{"timestamp":"2026-02-19T08:06:35.000Z","level":"INFO","service":"order-service","msg":"Service started","version":"2.4.1","pid":4001}
+{"timestamp":"2026-02-19T08:06:36.100Z","level":"INFO","service":"order-service","msg":"Connected to database","host":"db01.internal","port":5432,"db":"orders"}
+{"timestamp":"2026-02-19T08:06:36.200Z","level":"WARN","service":"order-service","msg":"Cache unavailable on startup, retrying in background","host":"redis01.internal"}
+{"timestamp":"2026-02-19T08:06:40.000Z","level":"INFO","service":"order-service","msg":"HTTP server listening","port":8080}
+{"timestamp":"2026-02-19T08:07:00.000Z","level":"INFO","service":"order-service","msg":"Cache reconnected","host":"redis01.internal","port":6379}
+{"timestamp":"2026-02-19T08:07:15.100Z","level":"INFO","service":"order-service","msg":"Request received","method":"GET","path":"/api/orders","user":"alice","request_id":"req-007","latency_ms":43}
